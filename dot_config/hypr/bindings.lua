@@ -42,7 +42,7 @@ o.bind("SUPER + SHIFT + C", "Basecamp", { webapp = "https://3.basecamp.com/" .. 
 
 -- Was: Calendar (HEY email, unused)
 hl.unbind("SUPER + SHIFT + E")
-o.bind("SUPER + SHIFT + E", "Email", { webapp = "https://gmail.com" })
+o.bind("SUPER + SHIFT + E", "Email", "omarchy-launch-terminal aerc")
 --
 -- Was: Signal
 hl.unbind("SUPER + SHIFT + G")
@@ -67,8 +67,10 @@ o.bind(
   .. '/.config/chromium-personal" --new-window "https://youtube.com/"'
 )
 
--- Activity monitor. Omarchy also binds this to SUPER + CTRL + T.
-o.bind("SUPER + SHIFT + T", "Activity", { tui = "btop" })
+-- Tiling --------------------------------------------------------------------
+
+-- Dropped from Omarchy's defaults: keeps the window tiled but at its own size.
+o.bind("SUPER + P", "Pseudo window", hl.dsp.window.pseudo())
 
 -- Mouse ---------------------------------------------------------------------
 
@@ -80,6 +82,7 @@ o.bind("SUPER + mouse:276", "Next workspace", hl.dsp.focus({ workspace = "e+1" }
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
 if o.dictation_installed and o.dictation_installed() then
-  o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
-  o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
+  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+  o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)",
+    "omarchy-dictation stop")
 end
