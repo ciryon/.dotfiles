@@ -67,6 +67,19 @@ o.bind(
   .. '/.config/chromium-personal" --new-window "https://youtube.com/"'
 )
 
+-- Home Assistant dashboard TUI (hadash) in a floating Ghostty window, sized by
+-- the com.ciryon.hadash rule in hyprland.lua. HA_URL and HA_TOKEN come from the
+-- HomeAssistant repo's .secrets file.
+o.bind(
+  "SUPER + SHIFT + H",
+  "Home Assistant",
+  "uwsm-app -- ghostty --class=com.ciryon.hadash --window-decoration=none -e sh -c '. "
+  .. home
+  .. "/Coding/Personal/HomeAssistant/.secrets; HA_URL=$HOST HA_TOKEN=$TOKEN exec "
+  .. home
+  .. "/Coding/Personal/hadash/target/release/hadash'"
+)
+
 -- Tiling --------------------------------------------------------------------
 
 -- Dropped from Omarchy's defaults: keeps the window tiled but at its own size.

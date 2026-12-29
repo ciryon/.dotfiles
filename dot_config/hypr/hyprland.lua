@@ -48,3 +48,11 @@ hl.on("workspace.created", function(ws)
   end
 end)
 o.window("com.ciryon.scratchpad", { float = true, center = true, size = { "(monitor_w*0.6)", "(monitor_h*0.4)" } })
+
+-- Home Assistant dashboard (Super+Shift+H, see bindings.lua).
+o.window("com.ciryon.hadash", {
+  float = true,
+  center = true,
+  size = { "(monitor_w*0.5)", "(monitor_h*0.7)" },
+  ["hyprbars:no_bar"] = true,
+})
