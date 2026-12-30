@@ -18,6 +18,9 @@ local home = os.getenv("HOME")
 hl.unbind("SUPER + ALT + RETURN")
 o.bind("SUPER + ALT + RETURN", "Tmux", "omarchy-launch-terminal tmux-session-start")
 
+
+hl.unbind("SUPER + CTRL + RETURN")
+o.bind("SUPER + CTRL + RETURN", "Tmux", "omarchy-launch-terminal ssh -t pulsserver tmux new-session -A -s Work")
 -- Applications --------------------------------------------------------------
 
 -- Was: Docker (lazydocker)
