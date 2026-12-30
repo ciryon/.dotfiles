@@ -44,6 +44,6 @@ say() {
     -H "Content-Type: application/json" \
     -d "$(jq -n \
       --arg text "$text" \
-      '{text: $text, model_id: "eleven_flash_v2_5"}')" \
+      '{text: $text, model_id: "eleven_v4_turbo"}')" \
     | mpv --no-video --really-quiet -
 }

@@ -1,14 +1,60 @@
 {
   "bar": {
+    "background": "opaque",
     "layout": {
       "center": [
         {
-          "id": "omarchy.clock",
+          "birthYear": 0,
           "format": "ddd d MMM HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
-          "verticalFormat": "HH\n—\nmm",
-          "birthYear": 0,
-          "lifeExpectancy": 90
+          "id": "omarchy.clock",
+          "lifeExpectancy": 90,
+          "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "centerBegin": [
+        {
+          "id": "omarchy.indicators"
+        }
+      ],
+      "centerEnd": [
+        {
+          "cities": [
+            {
+              "name": "Copenhagen",
+              "zone": "Europe/Copenhagen"
+            },
+            {
+              "name": "Dubai",
+              "zone": "Asia/Dubai"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            },
+            {
+              "name": "New York",
+              "zone": "America/New_York"
+            }
+          ],
+          "here": {
+            "lat": 56.04673,
+            "lon": 12.69437,
+            "name": "Helsingborg",
+            "region": "Skåne County, SE",
+            "zone": "Europe/Stockholm"
+          },
+          "id": "omarchy.elsewhen"
+        },
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "id": "omarchy.system-update"
         }
       ],
       "left": [
@@ -22,6 +68,9 @@
       "right": [
         {
           "id": "omarchy.tray"
+        },
+        {
+          "id": "netmojo.omdrop"
         },
         {
           "id": "omarchy.keyboard-layout"
@@ -51,6 +100,9 @@
           "id": "io.github.ciryon.spotify-output"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -60,54 +112,18 @@
           "id": "omarchy.power"
         }
       ],
-      "centerBegin": [
-        {
-          "id": "omarchy.indicators"
-        }
-      ],
-      "centerEnd": [
-        {
-          "id": "omarchy.elsewhen",
-          "cities": [
-            {
-              "name": "Copenhagen",
-              "zone": "Europe/Copenhagen"
-            },
-            {
-              "name": "Dubai",
-              "zone": "Asia/Dubai"
-            },
-            {
-              "name": "Tokyo",
-              "zone": "Asia/Tokyo"
-            },
-            {
-              "name": "Los Angeles",
-              "zone": "America/Los_Angeles"
-            },
-            {
-              "name": "New York",
-              "zone": "America/New_York"
-            }
-          ],
-          "here": {
-            "name": "Helsingborg",
-            "zone": "Europe/Stockholm",
-            "lat": 56.04673,
-            "lon": 12.69437,
-            "region": "Skåne County, SE"
-          }
-        },
-        {
-          "id": "omarchy.weather"
-        },
-        {
-          "id": "omarchy.system-update"
-        }
-      ]
+      "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
+  },
+  "cloneSourceRestores": [
+    "ciryon.lock"
+  ],
+  "disabledPlugins": [
+    "omarchy.lock"
+  ],
+  "dock": {
+    "visibility": "off"
   },
   "idle": {
     "lock": 600,
@@ -119,13 +135,10 @@
     },
     {
       "id": "typecraft.oma-cast"
+    },
+    {
+      "id": "io.voxtype.settings"
     }
   ],
-  "version": 1,
-  "disabledPlugins": [
-    "omarchy.lock"
-  ],
-  "cloneSourceRestores": [
-    "ciryon.lock"
-  ]
+  "version": 1
 }
