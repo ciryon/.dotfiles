@@ -7,3 +7,5 @@ idiomatic_version_file_enable_tools = ["ruby", "node"]
 go = "1.25.1"
 python = "3.12"
 ruby = "latest"
+television = "0.15.9"
+tmux = "3.8"
